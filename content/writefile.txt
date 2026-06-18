@@ -1,0 +1,3 @@
+so here is the content of both files 
+This is inside content folder and file name is first.txt
+ This is inside subfolder and file name is text.txt
